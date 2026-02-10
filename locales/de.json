@@ -21,8 +21,8 @@
     "decreasing": "Absteigend",
     "fluctuating": "Schwankend",
     "unknown": "Ich weiß nicht",
-    "large-spike": "Stark Ansteigend",
-    "small-spike": "Leicht Ansteigend"
+    "large-spike": "Große Spitze",
+    "small-spike": "Kleine Spitze"
   },
   "prices": {
     "description": "Wie hoch war der Preis für Rüben diese Woche auf deiner Insel?",
